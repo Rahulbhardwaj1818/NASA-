@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NASA — Explore the Cosmos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="index.css" />
+  <link rel="icon" href="https://www.nasa.gov/wp-content/themes/nasa/assets/favicons/favicon-32x32.png" sizes="32x32">
+  <meta name="description" content="A sleek, responsive NASA-themed website built with HTML and CSS.">
+</head>
+<body>
+  
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home">
+        <span class="brand-mark">NASA</span>
+        <span class="brand-sub">Explore the Cosmos</span>
+      </a>
+      <nav class="nav">
+        <a href="#missions">Missions</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#news">News</a>
+        <a href="#about">About</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Toggle Menu">☰</button>
+    </div>
+  </header>
+
+  
+  <section id="home" class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <h1>To the stars, and beyond.</h1>
+        <p>From the first steps on the Moon to new worlds across our solar system — join the journey of discovery.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#missions">Explore Missions</a>
+          <a class="btn btn-ghost" href="#news">Latest News</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true"></div>
+    </div>
+    <div class="scroll-indicator">Scroll</div>
+  </section>
+
+  <section id="missions" class="section">
+    <div class="container">
+      <h2 class="section-title">Featured Missions</h2>
+      <div class="grid cards">
+        <article class="card">
+          <img src="https://images-assets.nasa.gov/image/PIA24994/PIA24994~orig.jpg" alt="Artemis I Orion capsule above the Moon" loading="lazy">
+          <div class="card-body">
+            <h3>Artemis</h3>
+            <p>Human exploration program returning astronauts to the Moon and preparing for Mars.</p>
+            <a class="link" href="#">Learn more →</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images-assets.nasa.gov/image/PIA25019/PIA25019~orig.jpg" alt="The James Webb Space Telescope in space" loading="lazy">
+          <div class="card-body">
+            <h3>James Webb Space Telescope</h3>
+            <p>Peering further back in time than ever before to reveal the early universe.</p>
+            <a class="link" href="#">See discoveries →</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images-assets.nasa.gov/image/PIA24264/PIA24264~orig.jpg" alt="Perseverance rover on Mars" loading="lazy">
+          <div class="card-body">
+            <h3>Mars Perseverance</h3>
+            <p>Searching for signs of ancient life and collecting samples for future return to Earth.</p>
+            <a class="link" href="#">Rover updates →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" class="section alt">
+    <div class="container">
+      <h2 class="section-title">Image Gallery</h2>
+      <div class="grid gallery">
+        <figure class="shot">
+          <img src="https://images-assets.nasa.gov/image/PIA01320/PIA01320~orig.jpg" alt="Earth from space" loading="lazy">
+          <figcaption>Earthrise</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="https://images-assets.nasa.gov/image/PIA00342/PIA00342~orig.jpg" alt="Saturn and its rings" loading="lazy">
+          <figcaption>Saturn's Rings</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001913/GSFC_20171208_Archive_e001913~orig.jpg" alt="Pillars of Creation" loading="lazy">
+          <figcaption>Pillars of Creation</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000675/GSFC_20171208_Archive_e000675~orig.jpg" alt="Galaxy cluster" loading="lazy">
+          <figcaption>Galaxy Cluster</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="https://images-assets.nasa.gov/image/PIA12235/PIA12235~orig.jpg" alt="The Sun in ultraviolet" loading="lazy">
+          <figcaption>Our Sun</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="https://images-assets.nasa.gov/image/PIA03035/PIA03035~orig.jpg" alt="Jupiter's storm" loading="lazy">
+          <figcaption>Jupiter's Storm</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" class="section">
+    <div class="container">
+      <h2 class="section-title">Latest News</h2>
+      <div class="stack news">
+        <article class="news-item">
+          <time datetime="2025-08-20">Aug 20, 2025</time>
+          <h3>NASA Prepares Next Artemis Flight Test</h3>
+          <p>Engineering teams complete final integrated tests ahead of the next mission to the Moon.</p>
+          <a class="link" href="#">Read article →</a>
+        </article>
+        <article class="news-item">
+          <time datetime="2025-07-03">Jul 3, 2025</time>
+          <h3>Webb Spots the Earliest Known Galaxy Merger</h3>
+          <p>New observations challenge existing models of galaxy formation in the early universe.</p>
+          <a class="link" href="#">Read article →</a>
+        </article>
+        <article class="news-item">
+          <time datetime="2025-05-12">May 12, 2025</time>
+          <h3>Perseverance Begins New Science Campaign</h3>
+          <p>The rover targets a sedimentary unit believed to preserve ancient lake deposits.</p>
+          <a class="link" href="#">Read article →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section alt">
+    <div class="container">
+      <h2 class="section-title">About NASA</h2>
+      <p class="lead">The National Aeronautics and Space Administration leads the United States in civil space exploration and aeronautics research. From Earth to deep space, missions push the boundaries of science and technology.</p>
+      <div class="facts">
+        <div class="fact"><span class="num">1958</span><span class="label">Founded</span></div>
+        <div class="fact"><span class="num">+20</span><span class="label">Active Centers & Facilities</span></div>
+        <div class="fact"><span class="num">1000s</span><span class="label">Scientists & Engineers</span></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark">NASA</span>
+        <span class="brand-sub">For the benefit of all</span>
+      </div>
+      <div class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="#">FOIA</a>
+        <a href="#">Contact</a>
+      </div>
+      <p class="copyright">© <span id="year"></span> NASA (Demo Site)</p>
+    </div>
+  </footer>
+</body>
+</html>
